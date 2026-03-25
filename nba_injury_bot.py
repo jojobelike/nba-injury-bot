@@ -27,7 +27,7 @@ DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1486215251199262883/87d9
 
 RSS_URL = "https://www.rotowire.com/rss/news.php?sport=NBA"
 
-POLL_INTERVAL_SECONDS = 120  # Check every 2 minutes
+POLL_INTERVAL_SECONDS = 30  # Check every 30 seconds
 
 # Only post entries containing these keywords (case-insensitive)
 INJURY_KEYWORDS = [
