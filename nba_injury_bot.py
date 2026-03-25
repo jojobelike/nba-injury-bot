@@ -23,7 +23,7 @@ from datetime import datetime
 
 # ─── CONFIG ──────────────────────────────────────────────────────────────────
 
-DISCORD_WEBHOOK_URL = os.getenv("https://discord.com/api/webhooks/1486215251199262883/87d9wxwrvsQc_ywkrRfs_M8szcMpcrDzMH0v0GYhqO2WSXoDnpEf_uWG4Dbue89zhcmC", "YOUR_WEBHOOK_URL_HERE")
+DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1486215251199262883/87d9wxwrvsQc_ywkrRfs_M8szcMpcrDzMH0v0GYhqO2WSXoDnpEf_uWG4Dbue89zhcmC"
 
 RSS_URL = "https://www.rotowire.com/rss/news.php?sport=NBA"
 
